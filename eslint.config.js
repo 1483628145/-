@@ -83,6 +83,9 @@ export default defineConfig([
       'vue/multi-word-component-names': 'off',
       'vue/no-mutating-props': 'off',
       'vue/attribute-hyphenation': 'off',
+
+      'prettier/prettier': 'off',
+      'linebreak-style': 'off',
     },
   },
 ])
