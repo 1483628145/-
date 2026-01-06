@@ -8,10 +8,20 @@
     "build": "vue-tsc -b && vite build",
     "preview": "vite preview",
     "lint": "eslint src",
-    "fix": "eslint src --fix"
+    "fix": "eslint src --fix",
+    "prepare": "husky install"
   },
   "dependencies": {
     "vue": "^3.5.24"
+  },
+  "lint-staged": {
+    "*.{js,ts,vue,tsx,jsx}": [
+      "prettier --write",
+      "eslint --fix"
+    ],
+    "*.{css,scss,less,html,json,md}": [
+      "prettier --write"
+    ]
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.28.5",
@@ -27,6 +37,8 @@
     "eslint-plugin-prettier": "^5.5.4",
     "eslint-plugin-vue": "^10.6.2",
     "globals": "^17.0.0",
+    "husky": "^8.0.0",
+    "lint-staged": "^16.2.7",
     "postcss": "^8.5.6",
     "postcss-html": "^1.8.0",
     "postcss-scss": "^4.0.9",
